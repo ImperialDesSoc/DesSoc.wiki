@@ -1,3 +1,3 @@
 Welcome to the ImperialDesSoc.Github.io wiki!
 
-For wishlist, see [this link]().
+- [Website Design Specification](/ImperialDesSoc/ImperialDesSoc.Github.io/wiki/Website-Design-Specification).
