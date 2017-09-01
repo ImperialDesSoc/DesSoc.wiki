@@ -16,13 +16,13 @@ Design Engineering Society (607)
 <p align="center"><i>With desktop and mobile support</i></p>
 
 Hosted in GitHub / Union servers?  
-Login authorisation handled by Union OAuth (`LOG-IN`)  
+Login authorisation handled by Union OAuth (**`LOG-IN`**)  
 
 - **Welcome page - including About paragraph**
 - **About the Society**
   - Aims & Objectives
   - Constitution
-  - Committee with job roles (and past committees history) `LOG-IN`
+  - Committee with job roles (and past committees history) **`LOG-IN`**
 - **News & Upcoming events feed**
   - Facebook event feed? 
   - Live calendar link?
@@ -39,7 +39,7 @@ Login authorisation handled by Union OAuth (`LOG-IN`)
   - Link to academic ‘For Students’ page
   - Link to official Facebook year groups
   - Link to rep network
-- **Student access site / resources extension site** `LOG-IN`
+- **Student access site / resources extension site** **`LOG-IN`**
   - Forms page for easy access
   - Full contact list for different things
   - Voting page
@@ -50,7 +50,7 @@ Login authorisation handled by Union OAuth (`LOG-IN`)
     - Tutorial solutions
     - Videos to help
     - Links to help
-- **Our History (Archive)** `LOG-IN`
+- **Our History (Archive)** **`LOG-IN`**
   - Past committee contacts
   - Past industry connections
 - *Credits and management (Last update on X by Y)*
