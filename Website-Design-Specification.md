@@ -53,4 +53,5 @@ Login authorisation handled by Union OAuth (**`LOG-IN`**)
 - **Our History (Archive)** **`LOG-IN`**
   - Past committee contacts
   - Past industry connections
+- **Committee Log-in and Edit page** **`SPECIAL LOG-IN`**
 - *Credits and management (Last update on X by Y)*
