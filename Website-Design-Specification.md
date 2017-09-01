@@ -47,9 +47,9 @@ Login authorisation handled by Union OAuth (`LOG-IN`)
   - Academic content
     - Reading suggestions
     - Topics (of module)
-      - Tutorial solutions
-      - Videos to help
-      - Links to help
+    - Tutorial solutions
+    - Videos to help
+    - Links to help
 - **Our History (Archive)** `LOG-IN`
   - Past committee contacts
   - Past industry connections
