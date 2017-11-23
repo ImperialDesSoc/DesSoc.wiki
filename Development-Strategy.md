@@ -1,4 +1,6 @@
-## The Website Development Strategy
+<h3 align="center">
+<b>Website Development Strategy</b>
+</h3>
 
 - [ ] **Product Requirement Specification**: determine the functionality of the site, validate, and prioritise.
 - [ ] **System Design**: fragmentation of functionality into distinct elements and pages, design flow between them.
