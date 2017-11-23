@@ -11,9 +11,9 @@ Design Engineering Society (607)
 </h1>
 
 <h3 align="center">
-Product Development Strategy
+<a href="../Development-Strategy">Development Strategy</a>
 </h3>
 
 <h3 align="center">
-Product Requirement Specification
+<a href="../Requirement-Specification">Requirement Specification</a>
 </h3>
