@@ -5,6 +5,7 @@
 
 Hosted in GitHub / Union servers?  
 Login authorisation handled by Union OAuth (**`LOG-IN`**)  
+Keep logged in with cookies?  
 
 - **Welcome page - including About paragraph**
 - **About the Society**
